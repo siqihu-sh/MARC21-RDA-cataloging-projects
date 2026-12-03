@@ -1,0 +1,24 @@
+Record #4 (Nonfiction)
+020 ## $a 978125008156 $q paperback
+050 #4 $a DL41 $b .B66 2016
+082 04 $a 948.0712 $2 23
+100 1# $a Booth, Michael $e author
+245 14 $a The almost nearly perfect people : $b Behind the myth of the Scandinavian Utopia / $c Michael Booth, author.
+250 ## $a First Picador Paperback Edition.
+264 #1 $a New York, NY : $b Picador, $c 2016
+264 #4 $c ©2016 
+300 ## $a xi, 388 pages : $b maps ; $c 21 cm
+336 ## $a text $b txt $2 rdacontent
+337 ## $a unmediated $b n $2 rdamedia
+338 ## $a volume $b nc $2 rdacarrier
+504 ## $a Includes index(Pages from 375-388). 
+505 00 $a DENMARK – Happiness – Bacon – Gini – Boffers – Chicken – Vikings – 72 Percent – Hot-Tub Sanwiches – Denim Dungarees – The Law of Jante – Hygge – Legoland and Other Spiritual Sites – The Happiness Delusion – ICELAND – Hakarl – Bankers – Denmark – Elves – Steam – NORWAY – Drindls – Egoiste – The New Quislngs – Friluftsliv – Bananas – Dutch Disease – Butter – FINLAND – Santa – Slience – Alcohol – Sweden – Russia – Candles to the People – Wives – SWEDEN – Crayfish – Donnald Duck – Stockholm Syndrome – Integration – Catalonians – Somali Pizza – The Party – Guilt – Hairnets – Class – Ball Bearings 
+520 ## $ A journalist Michael Booth has lived among the Scandinavians for more than ten years, and he has grown increasingly frustrated with the rose-tinted view of this part of the world offered up by the Western media. In this timely book he leaves his adopted home of Denmark and embarks on a journey through all five of the Nordic countries to discover who these curious tribes are, the secrets of their success, and, most intriguing of all, what they think of one another. Why are the Danes so happy, despite having the highest taxes? Do the Finns really have the best education system? Are the Icelanders as feral as they sometimes appear? How are the Norwegians spending their fantastic oil wealth? And why do all of them hate the Swedes? In The Almost Nearly Perfect People Michael Booth explains who the Scandinavians are, how they differ and why, and what their quirks and foibles are, and he explores why these societies have become so successful and models for the world. Along the way a more nuanced, often darker picture emerges of a region plagued by taboos, characterized by suffocating parochialism, and populated by extremists of various shades. They may very well be almost nearly perfect, but it isn’t easy being Scandinavian. $c Amazon.com.
+650 #0 $a Scandinavia $x Civilization.
+650 #0 $a Denmark $x Civilization.
+650 #0 $a Finland $x Civilization.
+650 #0 $a Norway $x Civilization.
+650 #0 $a Iceland $x Civilization
+
+Reflection: I grappled with the subject headings for this book, which is about the Nordic countries. When I looked it up in LCSH, I found that “Nordic countries” uses the heading Scandinavia. However, Scandinavia usually refers only to Denmark, Norway, and Sweden. The LCSH scope notes clarify: works on the region composed of Denmark, Norway, and Sweden—and sometimes expanded to include Finland and Iceland—are entered under Scandinavia. Works specifically about the northern European peninsula comprising Norway and Sweden are entered under Scandinavian Peninsula. This made me wonder whether using Scandinavia might exclude Finland and Iceland. Would adding each of the five countries as separate 650 fields ensure that all Nordic countries are properly represented? But I found there was no SH for SWEDEN…
+
