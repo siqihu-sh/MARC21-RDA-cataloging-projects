@@ -1,0 +1,19 @@
+Record #3 (Series)
+020 ## $a 9781649374042 $q hardcover
+050 #4 $a PS3625.A7384 $b F68 2023
+082 04 $a 813.6 $2 23
+100 1# $a $a Yarros, Rebecca $e author.
+245 10 $a Fourth Wing / $c Rebecca Yarros, Author.
+250 ## First Edition May 2023.
+264 #1 $a Shrewsbury, PA : $b Entangled Publishing, LLC $c [2023]
+264 #4 $c ©2023
+300 ## $a 517 pages : $b maps ; 24 cm.
+490 1# $a Empyrean series; $v book 1
+520 ## $a “Twenty-year-old Violet Sorrengail was supposed to enter the Scribe Quadrant, living a quiet life among books and history. Now, the commanding general—also known as her tough-as-talons mother—has ordered Violet to join the hundreds of candidates striving to become the elite of Navarre: dragon riders. But when you’re smaller than everyone else and your body is brittle, death is only a heartbeat away...because dragons don’t bond to “fragile” humans. They increase them. With fewer dragons willing to bond than cadets, most would kill Violet to better their own chances of success. The rest would kill her just for being her mother’s daughter—like Xaden Riorson, the most powerful and ruthless wingleader in the Riders Quadrant. She’ll need every edge her wits can give her just to see the next sunrise.” $c Dust jacket.
+650 #0 $a Dragons $v fiction.
+650 #0 $a Magic $v fiction.
+650 #0 $a Women in war  $v fiction.
+655 #0 $a Fantasy fiction.
+800 1# $a Yarros, Rebecca. $t Empyrean series $v book 1.
+
+Reflection: This record is unexpectedly short. Completing the 050 and 082 fields was straightforward, since this is a work of fiction and the author has an established classification number. The more challenging part was the absence of series information in the item itself; however, after the last class, I learned that it is acceptable to consult reliable online sources to supply this information.
