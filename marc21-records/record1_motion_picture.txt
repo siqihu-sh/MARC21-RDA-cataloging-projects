@@ -1,0 +1,45 @@
+Record #1 (Motion picture)
+050 #4 $a PN 1997 .G74 1974
+082 04 $a 791.43 $2 23
+130 0# $a The Great Gatsby (Motion picture)
+245 14 $a The Great Gatsby / $c Paramount Pictures; produced by David Merrick; directed by Jack Clayton; screenplay by Francis Ford Coppola.
+250 ## $a Widescreen Collection.
+257 ## $a United States $2 naf
+264 #1 $a Los Angeles, California : $b Paramount Home Entertainment, $c 2017
+264 #1 $a Burbank, CA: $b Warner Home Video, $c [2017]
+264 #4 $c ©2017
+300 ## $a 1 videodisc (143 min.) : $b sound, color ; $c 4 ¾ in
+336 ## $a two-dimensional moving image $b tdi $2 rdacontent
+337 ## $a video $b v $2 rdamedia
+338 ## $a videodisc $b vd $2 rdacarrier
+344 ## $a digital $b optical $g English 5.1 surround, English Mono $h 5.1 Dolby Surround $2 rda
+347 ## $b DVD video $e Region 1 $2 rda
+500 ## $a Widescreen version (Enhanced for 16:9 TVs)
+508 ## $a Music supervised and conducted by Nelson Riddle.
+511 1# $a Robert Redford, Mia Farrow, Karen Black, Scott Wilson, Sam Waterston, Lois Chiles, Bruce Dern.
+520 ## $a “The 20’s never roared louder than in this sumptuously romantic retelling of F.Scott Fizgerarald’s Jazz Age classic. Robert Redford stars as Jay Gatsby, who had once loved beautiful, spoiled Daisy Buchanan (Mia Farrow), then lost her to a rich boy. But now Gatsby is mysteriously wealthy … and ready to risk everything to woo Daisy back. A winner of two Academy Awards, The Great Gatsby features a fine supporting cast and an elegant script by Francis Ford Coppola. And at its venter is the opulent evocation of an era of hot Jazz and cold champagne, of women as exotic and demanding as hothouse flowers, and of lives made soft by too much, too soon.” $c back cover.
+521 ## $a MPAA rating: PG(some materials may not be suitable for children).
+546 ## $a Soundtrack in English, subtitles in English. 
+586 ## $a Academy Award winner for Costume Design and Best Scoring, 1974
+586 ## $a Academy Award winner for Original Song Score and Adaptation, 1974
+588 0# $a Title from disc label.
+650 #0 $a Social classes $z New York (State) $z Long Island $v Fiction.
+650 #0 $a Wealth $v Fiction.
+655 #0 $a Feature films.
+655 #0 $a Fiction films.
+700 1# $a $a Merrick, David, $d 1911-2000, $e producer.
+700 1# $a $a Coppola, Francis Ford, $d 1939-, $e screenwriter.
+700 1# $a $a Clayton, Jack, $d 1921-1995, $e film director.
+700 1# $a  Redford, Robert,  $e actor.
+700 1# $a Farrow, Mia, $d 1945-, $e actor.
+700 1# $a $a Black, Karen, $d 1939-2013, $e actor.
+700 1# $a Wilson, Scott, 1942-2018,  $e actor.
+700 1# $a Waterston, Sam,  $e actor.
+700 1# $a Chiles, Lois, 1947- , $d 1976-, $e actor.
+700 1# $a $a Dern, Bruce, $d 1976-, $e actor.
+700 1# $a $a Riddle, Nelson, $e music supervisor.
+700 1# $i Motion picture adaptation of (work): $a Fitzgerald, F. Scott (Francis Scott), 1896-1940 $t Great Gatsby.
+710 2# $a Paramount Digital Entertainment (Firm), $e production company.
+710 2# $a Warner Home Video (Firm), $e distributor.
+
+Reflection: I initially felt overwhelmed by The Devil Wears Prada, so I decided to catalog the moving image first. After finishing it, I realized it was not as difficult as I had expected. Perhaps the film I cataloged contained less information than The Devil Wears Prada, which made the process more manageable. Compared to my first attempt, many things became clearer: the 245 field includes only creator-level contributors; 508 is used for artistic and technical credits; 511 is limited to performers and cast, excluding assistants and associate roles. All individuals named in the 245, 508, and 511 fields should also be given corresponding 700 added entries.
