@@ -1,0 +1,34 @@
+Record #2 (Audiobook)
+020 ## $a 978059363539 $q audiobook
+028 01 $a PRHA 8174 $b Penguin Random House
+050 #4 $a PS3608.A71522 $b M35 2023
+082 04 $a 813.54 $2 23
+100 1# $a Hanks, Tom, $e author, narrator.
+245 14 $a The making of another major motion picture masterpiece / $c Tom Hanks.
+264 #1 $a New York, New York: $b Penguin Random House, $c 2023.
+264 #4 $c ℗2023
+300 ## $a 13 compact discs (16 hrs.) ; $c 4 ¾ in
+336 ## $a spoken word $b spw $2 rdacontent
+337 ## $a audio $b s $2 rdamedia
+338 ## $a audio disc $b sd $2 rdacarrier
+344 ## $a digital $b optical $g stereo $2 rda
+347 ## $a CD audio $2 rda
+500 ## $a unabridged 
+500 ## “includes a PDF with the comics from the book and a QR code for access to the original screenplay of KNIGHTSHADE: THE LATHE OF FIREFALL”
+511 1# $a Read by Tom Hanks with Peter Gerety, Natalie Morales, Ego Nwodim, Nasim Pedrad, Connor Ratliff, Holland Taylor, Rita Wilson, and a Full Cast.
+520 ## $a “Part One of this story takes place in 1947. A troubled soldier, returning from the war, meets his talented five-year-old nephew, leaves an indelible impression, and then disappears for twenty-three years. Cut to 1970: The nephew, now drawing underground comic books in Oakland, California, reconnects with his uncle and, remembering the comic book he saw when he was five, draws a new version with his uncle as a World War II fighting hero. Cut to the present day: A commercially successful director discovers the 1970 comic book and decides to turn it into a contemporary superhero movie. Cue the cast: We meet the film’s extremely difficult male star, his wonderful leading lady, the eccentric writer/director, the producer, the gofer production assistant, and everyone else on both sides of the camera. Bonus material: Interspersed throughout are three comic books that are featured in the story—all created by Tom Hanks himself—including the comic book that becomes the official tie-in to this novel’s "major motion picture masterpiece." $c Publisher.
+588 ## $a Title from disc label.
+650 #0 $a motion picture industry $v fiction.
+650 #0 $a Motion picture plays $x Production and direction $v fiction.
+655 #1 $a Novels.
+700 1# $aGerety, Peter $e narrator.
+700 1# $a Morales, Natalie, 1972-  $e narrator.
+700 1# $a Nwodim, Ego, 1988- $e narrator.
+700 1# $a Pedrad, Nasim, 1981- $e narrator.]
+700 1# $a Ratliff, Connor $e narrator.
+700 1# $a Taylor, Holland $e narrator.
+700 1# $a Wilson, Rita $e narrator.
+700 1# $i Complemented by (expression): $a Hanks, Tom,  $t Making of another major motion picture masterpiece $s text.
+
+Reflection: This audiobook includes several elements that confused me. It has multiple narrators and is described as having a “full cast,” and I was unsure whether “full cast” refers to an omitted list of additional performers. I was also uncertain whether any special treatment was required beyond transcribing this information in the 511 field. Additionally, the container includes the phrase “A novel.” I wondered whether this should be recorded in a 655 field and, if so, which second indicator would be appropriate.
+
