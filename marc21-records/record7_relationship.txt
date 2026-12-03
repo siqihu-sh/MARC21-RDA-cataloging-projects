@@ -1,0 +1,26 @@
+Record #7 (Relationship)
+020 ## $a 978172845899 $q paperback
+050 #4 $a E98.P5	$b K56 2022
+082 04 $a 508.8 $2 23
+100 1# $a Kimmerer, Robin Wall, $d 1953-, $e author.
+245 10 $a Brading Sweetgrass for young adult: $b Indigenous Wisdom, Scientific Knowledge and the Teaching of Plants / $c Robin Wall Kommerer; Adapted by Monique Gray Smith, illustrations by Nicole Neidhardt.
+264 #1 $a Minneapolis, MN : $b Zest Books, an imprint of Lerner Publishing Group,$c 2022.
+264 #4 $c ©2022
+300 ## $a 304 pages : $b illustrations; $c 22 cm
+336 ## $a text $b txt $2 rdacontent
+337 ## $a unmediated $b n  $2 rdamedia
+338 ## $a volume $b nc $2 rdacarrier
+504 ## $a Includes bibliographical references and index (pages 294-304).
+505 00 $a MEETING SWEETGRASS – An Invitaiton to Remember – Skywomen Falling – Wiingaashk – PLANTING SWEETGRASS – The Council of Pecans – The Gift of Strawberries – An Offering – Aster and Goldenrod – TENDING SWERETGRASS – Maple Sugar Moon – Witch Hazel – Allegiance to Gratitude – PICKING SWEETGRASS – Epiphany in the Beans – The Three Sisters – Wisgaak Gokpendgen: A Black Ash Basket – Mishkos Kenomagwen: The Teaching of Grass – Maple Nation: A Citizenship Guide – The Honorable Harvest – BRADING SWEETGRASS – In the Footsteps of Nanabozho: Becoming Indigenous to Place – Sitting in a Circle – Burning Cascade Head – Putting Down Roots – Old-Growth Children – BURNING SWEETGRASS – Windigo Footprints — People of Corn, People pf Light – Shkiagen: The People of the Seventh Fire – Defeating Windigo.
+520 ## $a "As a botanist, Robin Wall Kimmerer is trained to use the tools of science to ask questions of nature. As a member of the Citizen Potawatomi Nation, she embraces plants and animals as our oldest teachers. Drawing from her experiences as an Indigenous scientist, Kimmerer demonstrated how when we listen to the languages of other beings—from strawberries and witch hazel to water lilies and lichen—we are capable of understanding the generosity of the earth and learn to give our own gifts in return in her best-selling book Braiding Sweetgrass. Adapted for young adults by Monique Gray Smith, this new edition reinforces how wider ecological understanding stems from listening to the earth’s oldest teachers: the plants around us. With informative sidebars, reflection questions, and art from illustrator Nicole Neidhardt, Braiding Sweetgrass for Young Adults highlights how acknowledging and celebrating our reciprocal relationship with the earth results in a wider, more complete understanding of our place and purpose.
+"  $c Publisher.
+521 1# $a 12-18 years.
+521 2# $a Grades 7-9.
+650 #0 $a Indian philosophy $v Juvenile literature.
+650 #0 $a Botany $x philosophy $v Juvenile literature.
+650 #0 $a Human-plant reletioanships $v Juvenile literature.
+700 1# $a, Gray Smith, Monique, 1968-, $e adoptor.
+700 1# $a, Neidhardt, Nicole, $e illustrator.
+700 1# $a adaptation of (work) $a Kimmerer, Robin Wall, $d 1953-, $t Brading Sweetgrass for: Indigenous Wisdom, Scientific Knowledge and the Teaching of Plants  $s text.
+
+Reflection: This book contains numerous illustrations, appearing almost every two pages. I understand this is because it was adapted for young adults, so I believe the illustrator should be considered a creator-level contributor and included in the 245 field. The book also has two copyright dates: one for the original edition and one for this adapted edition. Since I am cataloging the adapted version, I should record the copyright date of the new edition.
