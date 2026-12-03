@@ -1,0 +1,21 @@
+Record #6 (Fiction)
+020 ## $a  9781940627526 $q hardcover
+050 #4 $a  PS3613.O56 $b S43 2022
+082 04 $a  813.6 $2 23
+100 1# $a  Molnar, Marta, $e author.
+245 10 $a The secret life of sunflowers / $c Marta Molnar.
+264 #4 $c ©2022
+300 ## $a  369 pages ; $c 24 cm.
+336 ## $a  text $b txt $2 rdacontent
+337 ## $a  unmediated $b n $2 rdamedia
+338 ## $a  volume $b nc $2 rdacarrier
+490 1# $a  Light & life ; $v book 1
+520 ## $a “When Hollywood auctioneer Emsley Wilson finds her famous grandmother's diary while cleaning out her New York brownstone, the pages are full of surprises. The first surprise is, the diary isn't her grandmother's. It belongs to Johanna Bonger, Vincent van Gogh's sister-in-law. Johanna inherited Vincent van Gogh's paintings. They were all she had, and they weren't worth anything. She was a 28 year old widow with a baby in the 1800s, without any means of supporting herself, living in Paris where she barely spoke the language. Yet she managed to introduce Vincent's legacy to the world. The inspiration couldn't come at a better time for Emsley. With her business failing, an unexpected love turning up in her life, and family secrets unraveling, can she find answers in the past?” $c Bookcover.
+600 01 $a Gogh, Vincent van, $d 1820-1888 $v Fiction.
+650 #0 $a Art history $v Fiction.
+650 #0 $a Actioneers $z women $v Fiction.
+655 #0 $a Historical fiction.
+800 1# $a Molnar, Marta, $t light & life; $v bk. 1.
+
+Reflection: There is no existing name authority record for the author, so I need to create one. She is an American writer active after 2000, which narrows the classification to PS3600–3626. Her last name is Molnar, so according to the schedule, it falls under PS3613.A–Z. The “A–Z” portion depends on the second letter of her name, which is “O.” Using the Cutter table, this expands to O56. I then checked PS3613.O56 in the LCC and found that no other authors are using the same number. The book is self-published, so I could not find any publisher information in the item itself or online.
+
