@@ -1,0 +1,19 @@
+Record #8 (fiction)
+020 ## $a 9781492666899 $q paperback
+050 #4 $a PS3620.E75 $b .O55 2016
+082 04 $a 813.6 $2 23
+100 1# $a Benedict, Marie, $e author.
+245 14 $a The Only Women in the Room / $c Marie Benedict.
+264 #1 $a Naperville, Illinois: $b Sourcebooks Landmark, an imprint of Sourcebook, $c [2019]
+264 #4 $c ©2019
+300 ## $a 315 pages; $c 21 cm
+336 ## $a text $b txt $2 rdacontent
+337 ## $a unmediated $b n $2 rdamedia
+338 ## $a volume $b nc $2 rdacarrier
+520 ## $a “Her beauty almost certainly saved her from the rising Nazi party and led to marriage with an Austrian arms dealer. Underestimated in everything else, she overheard the Third Reich’s plans while at her husband’s side, understanding more than anyone would guess. She devised a plan to flee in disguise from their castle, and the whirlwind escape landed her in Hollywood. She became Hedy Lamarr, screen star. But she kept a secret more shocking than her heritage or her marriage: she was a scientist. And she knew a few secrets about the enemy. She had an idea that might help the country fight the Nazis…if anyone would listen to her. A powerful novel based on the incredible true story of the glamour icon and scientist whose groundbreaking invention revolutionized modern communication, The Only Woman in the Room is a masterpiece.” $c Publisher.
+600 10 $a Lamarr, Hedy, $d 1914-2000 $v Fiction.
+650 #0 $a Women scientists $y 20 century $v Fiction.
+650 #0 $a World War, 1939-1945 $v Fiction.
+655 #0 $a Historical Fiction.
+
+Reflection: My original idea was to put World War II in a 650 field in subfield $y, but I realized that World War II cannot be used as a floating subdivision. Therefore, I entered it in a separate 650 field. This work is relatively simple and does not have many AAP or relationships. Since the story is based on Hedy Lamarr, I also added a 600 field for her as a subject.
