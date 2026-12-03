@@ -1,0 +1,22 @@
+Record #5 (Nonfiction)
+020 ## $a 9781451621389 $q paperback
+020 ## $a 9781451621396 $q ebook
+050 #4 $a RC600 $b .C34 2022
+082 04 $a 616.97075092  $2 23
+100 1# $a Cahalan, Susannah, $e author.
+245 10 $a Brain on fire : $b My month of Madness / $c Susannah Cahalan.
+250 ## $a Tenth anniversary edition.
+264 #1 $a New York, NY : $b An Imprint of Simon & Schuster, $c 2022.
+300 ## $a xiii, 274 pages : $b illustrations, $c 22 cm
+336 ## $a text $b txt $2 rdacontent
+337 ## $a unmediated $b n  $2 rdamedia
+338 ## $a volume $b nc $2 rdacarrier
+504 ## $a Includes bibliographical references (pages 261-269).
+505 00 $a Bedbug Blues – The Girl in the Black Lace Bra – Carota – The Wrestler – Cold Roses – America’s Most Wanted – On the Road Again – Out-of Body Experience  – A Touch of Madness  – Mixed Episodes – Keppra – The Ruse – Buddha – Search and Seizure – The Capgras Delusion – Postictal Fury  – Multiple Personality Disorder – Breaking News – Big Man – The slope of Interruptions – A Beautiful Mess – Dr. Najjar – IVIG – Blue Devil Fit – The Clock – Brain Biopsy – Shadowboxer – Dalmau’s Disease – Rhubarb – The Big Reveal – 90 Percent – Homecoming – California Dreamin’ – The Videotape – Stuffed Animals – Wild at Heart – Friends – Within Normal Limits – Umbrella – Chronology – Infinite Jest – NDMA – Partial Return – The Five W’s – Grand Rounds – The Exorcist  – Suvivor’s Guilt –  Hometown Boy Makes Good – Ecstatic – Flight Risk? – Madame X – The Purple Lady 
+520 ## $a "When twenty-four-year-old Susannah Cahalan woke up alone in a hospital room, strapped to her bed and unable to move or speak, she had no memory of how she’d gotten there. Days earlier, she had been on the threshold of a new, adult life: at the beginning of her first serious relationship and a promising career at a major New York newspaper. Now she was labeled as violent, psychotic, a flight risk. What happened?" $c Publisher.
+600 #0 $a Cahalan, Susannah $v Biography.
+650 #0 $a Autoimmune diseases $x Patients $z United State $v Biography.
+650 #0 $a Mental health $x Patients $z United State $v Biography.
+650 #0 $a Diagnostic errors $v Biography.
+
+Reflection: This record is similar to the assignment record When Breath Becomes Air. Having completed that assignment was very helpful, as it made cataloging this book much smoother. There were not many questions or uncertainties while working on it.
