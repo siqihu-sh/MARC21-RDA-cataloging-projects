@@ -6,7 +6,7 @@ The portfolio demonstrates the application of cataloging standards, specifically
 
 ## Standards and Frameworks Applied
 - **Metadata Format:** MARC21 (Bibliographic)
-- **Descriptive Standards:** RDA (Resource Description and Access), LC RI (Library of Congress Romanization/Resource Description)
+- **Descriptive Standards:** RDA (Resource Description and Access)
 - **Classification Systems:** Library of Congress Classification (LCC), Dewey Decimal Classification (DDC)
 - **Subject Access & Authority Control:** Library of Congress Subject Headings (LCSH), LC Name Authority File (NAF)
 
